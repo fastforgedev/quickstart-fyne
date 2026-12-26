@@ -45,7 +45,8 @@ jobs:
             pkg-config \
             libgl1-mesa-dev \
             xorg-dev \
-            libxkbcommon-dev
+            libxkbcommon-dev \
+            libwayland-dev
 
       - name: Install appimagetool
         if: matrix.platform == 'linux'
